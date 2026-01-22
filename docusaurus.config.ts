@@ -3,21 +3,33 @@ import type { Config } from "@docusaurus/types";
 import { themes as prismThemes } from "prism-react-renderer";
 
 const config: Config = {
-  title: "My Site",
-  tagline: "Dinosaurs are cool",
+  title: "Logbase Docs",
+  tagline: "Powerful logging for your applications",
   favicon: "img/favicon.ico",
 
-  url: "https://your-docusaurus-site.example.com",
+  url: "https://logbase.com",
   baseUrl: "/",
 
   organizationName: "facebook",
   projectName: "docusaurus",
 
   onBrokenLinks: "throw",
-  onBrokenMarkdownLinks: "warn",
+  onBrokenMarkdownLinks: "throw",
 
   trailingSlash: false,
 
+  headTags: [
+    {
+      tagName: "link",
+      attributes: {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+      },
+    },
+  ],
+  future: {
+    v4: true,
+  },
   presets: [
     [
       "classic",
@@ -40,7 +52,7 @@ const config: Config = {
     image: "img/docusaurus-social-card.jpg",
     colorMode: {
       defaultMode: "light",
-      disableSwitch: true,
+      disableSwitch: false,
       respectPrefersColorScheme: false,
     },
     navbar: {
@@ -48,22 +60,32 @@ const config: Config = {
         alt: "My Site Logo",
         src: "img/logo.svg",
       },
+
       items: [
         {
           type: "html",
-          value: "Documentation",
+          value: "Docs",
           position: "left",
         },
         {
           type: "search",
-          position: "left",
+          position: "right",
         },
       ],
+    },
+    docs: {
+      sidebar: {
+        autoCollapseCategories: true,
+        hideable: true,
+      },
     },
 
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.duotoneLight,
+    },
+    toc: {
+      position: "right",
     },
   } satisfies Preset.ThemeConfig,
 };

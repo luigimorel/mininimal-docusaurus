@@ -3,44 +3,26 @@ slug: /
 sidebar_position: 1
 ---
 
-# Welcome to [Your Project Name]
+# Logbase Documentation
 
-Let's discover **[Your Project]** in less than 5 minutes.
+Meet the powerful logging solution for your applications. Built for developers and teams.
 
-## Getting Started
-
-Get started by following this quick tutorial.
-
-### What you'll need
-
-- [Node.js](https://nodejs.org/en/download/) version 18.0 or above:
-  - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
-
-## Generate a new site
-
-Generate a new Docusaurus site using the **classic template**.
-
-The classic template will automatically be added to your project after you run the command:
-
-```bash
-npm init docusaurus@latest my-website classic
-```
-
-You can type this command into Command Prompt, Powershell, Terminal, or any other integrated terminal of your code editor.
-
-The command also installs all necessary dependencies you need to run Docusaurus.
-
-## Start your site
-
-Run the development server:
-
-```bash
-cd my-website
-npm run start
-```
-
-The `cd` command changes the directory you're working with. In order to work with your newly created Docusaurus site, you'll need to navigate the terminal there.
-
-The `npm run start` command builds your website locally and serves it through a development server, ready for you to view at http://localhost:3000/.
-
-Open `docs/intro.md` (this page) and edit some lines: the site **reloads automatically** and displays your changes.
+<div class="py-8">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+    <div class="bg-white border border-slate-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
+      <h3 class="text-xl font-semibold mb-2">🚀 Quickstart</h3>
+      <p class="text-slate-600 mb-4">Deploy your first logging setup in minutes with our step-by-step guide.</p>
+      <a href="/docs/getting-started" class="inline-block px-4 py-2 bg-sky-500 text-white rounded-md font-medium hover:bg-sky-600 transition-colors">Get Started</a>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
+      <h3 class="text-xl font-semibold mb-2">🔐 Authentication</h3>
+      <p class="text-slate-600 mb-4">Learn how to authenticate and secure your Logbase instance.</p>
+      <a href="/docs/authentication" class="inline-block px-4 py-2 bg-sky-500 text-white rounded-md font-medium hover:bg-sky-600 transition-colors">Learn More</a>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
+      <h3 class="text-xl font-semibold mb-2">📖 Intro</h3>
+      <p class="text-slate-600 mb-4">Understand the basics of Logbase and how it works.</p>
+      <a href="/docs/intro" class="inline-block px-4 py-2 bg-sky-500 text-white rounded-md font-medium hover:bg-sky-600 transition-colors">Read Intro</a>
+    </div>
+  </div>
+</div>
